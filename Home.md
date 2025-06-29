@@ -1,0 +1,3 @@
+Welcome to the Mohamed Alie Portfolio Web wiki!
+
+Mohamed Alie Kamara is a passionate web developer and technology enthusiast from Sierra Leone. With a strong background in front-end and back-end development, Mohamed specializes in building responsive, user-friendly websites and applications. He is dedicated to continuous learning and enjoys collaborating on innovative projects that solve real-world problems. Outside of coding, Mohamed is active on social media, sharing insights and connecting with fellow tech professionals. He is committed to making a positive impact through technology and empowering others in his community.
